@@ -1,0 +1,10 @@
+{
+  "name": "math-chile",
+  "displayName": "Matemática para Chile",
+  "version": "1.0.0",
+  "description": "Crea actividades interactivas de matemática en español, de 6° básico a 4° medio y electivos de estadística y cálculo.",
+  "author": { "name": "jjeap65", "url": "https://github.com/jjeap65" },
+  "repository": "https://github.com/jjeap65/math-chile",
+  "license": "MIT",
+  "keywords": ["matematica", "chile", "educacion", "mineduc", "profesores"]
+}

@@ -1,0 +1,13 @@
+{
+  "name": "math-chile",
+  "owner": { "name": "jjeap65", "url": "https://github.com/jjeap65" },
+  "metadata": { "description": "Actividades interactivas de matemática para clases en Chile." },
+  "plugins": [
+    {
+      "name": "math-chile",
+      "source": "./plugins/math-chile",
+      "description": "Crea actividades interactivas de matemática en español, de 6° básico a 4° medio y electivos.",
+      "category": "education"
+    }
+  ]
+}
